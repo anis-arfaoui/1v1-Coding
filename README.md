@@ -10,8 +10,9 @@ Submitted as part of the **Master's in Software Engineering and Smart Systems (I
 
 ```
 complete-1v1coding/
-├── 1v1-Coding-Sprint1/        # Sprint 1 Deliverable: Web Page UI & Layout Foundations
+├── 1v1-Coding-Sprint1/        # Sprint 1 Deliverable: Foundation and Multiplayer Rooms
 ├── 1v1-Coding-Sprint2/        # Sprint 2 Deliverable: Coding Challenge & Match Logic
+├── 1v1-Coding-Sprint3/        # Sprint 3 Deliverable: Hardening, Deployment and Final Demo
 ├── 1v1-Coding/                # Complete 5-Sprint Implementation (Full Application)
 └── report/                    # Academic Specifications & Agile Project Reports
     ├── 1v1_Coding_Duel_Project_Report.pdf   # Full Academic Report (PDF)
@@ -33,7 +34,12 @@ complete-1v1coding/
 - **Tech Stack:** React 18, Vite, Tailwind CSS v4, CodeMirror 6, Node.js + Express, Socket.IO, Web Workers
 - Features synchronized 3-2-1 countdown overlay, CodeMirror 6 in-browser IDE with JavaScript ES6 syntax and One Dark theme, Web Worker sandboxed execution with 2000ms safety timeout guard against infinite loops, server-authoritative timer clock, progressive hint unlocking at 1/3 and 2/3 of elapsed duration, real-time opponent progress updates, first-to-solve atomic win referee, draw on timer expiration, mid-game forfeit resolution, and automated E2E integration test suite (`npm test`).
 
-### 3. `1v1-Coding` (Full 5-Week Implementation)
+### 3. `1v1-Coding-Sprint3` (Sprint 3 Increment)
+- **Focus:** Hardening, Deployment and Final Demo (US-10 to US-12)
+- **Tech Stack:** React 18, Vite, Tailwind CSS v4, CodeMirror 6, Node.js + Express, Socket.IO, Web Workers, Web Audio API, Docker
+- Features production-hardened server configuration, health monitoring (`/api/health`), memory leak interval guards, audio mute state persistence (`localStorage`), responsive layout polish, containerization (`Dockerfile`), 1-click cloud blueprint (`render.yaml`), comprehensive automated regression test suite (`npm test`), and two-device testing review protocol.
+
+### 4. `1v1-Coding` (Full 5-Week Implementation)
 - **Tech Stack:** React 18, Vite, Tailwind CSS v4, CodeMirror 6, Node.js + Express, Socket.IO, Web Workers, Web Audio API
 - **Features:**
   - Real-time WebSocket matchmaking with 6-character codes.
@@ -51,6 +57,16 @@ complete-1v1coding/
 ---
 
 ## 🛠️ Quick Start
+
+To run Sprint 3 (Latest Increment):
+
+```bash
+cd 1v1-Coding-Sprint3
+npm install
+npm run build
+npm start
+```
+Open **`http://localhost:3000`** in two browser tabs to start a duel!
 
 To run Sprint 2:
 
