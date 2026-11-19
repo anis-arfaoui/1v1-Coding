@@ -135,7 +135,7 @@ process.on('SIGINT', () => gracefulShutdown('SIGINT'));
 // Only bind to PORT automatically if not in a test runner environment
 const PORT = process.env.PORT || 3000;
 if (process.env.NODE_ENV !== 'test') {
-  server.listen(PORT, () => {
+  server.listen(PORT, '0.0.0.0', () => {
     console.log(`⚔️  1v1 Coding Duel (Sprint 3) server listening on http://localhost:${PORT}`);
     console.log(`📡 Health endpoint available at http://localhost:${PORT}/api/health`);
   });

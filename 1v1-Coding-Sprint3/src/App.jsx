@@ -37,12 +37,23 @@ export default function App() {
     function onConnect() {
       setIsConnected(true);
       setMyId(socket.id);
+      setErrorMessage(null);
       console.log('[Socket] Connected to server with id:', socket.id);
     }
 
     function onDisconnect() {
       setIsConnected(false);
       console.log('[Socket] Disconnected from server');
+    }
+
+    function onConnectError(err) {
+      console.warn('[Socket Connect Error]:', err?.message || err);
+      setIsConnected(false);
+      setIsCreating(false);
+      setIsJoining(false);
+      setErrorMessage(
+        'Unable to connect to game server. Please make sure the backend is running on port 3000.'
+      );
     }
 
     function onRoomCreated({ roomCode: code, difficulty: diff, players: initialPlayers }) {
@@ -153,6 +164,7 @@ export default function App() {
 
     socket.on('connect', onConnect);
     socket.on('disconnect', onDisconnect);
+    socket.on('connect_error', onConnectError);
     socket.on('room_created', onRoomCreated);
     socket.on('room_joined', onRoomJoined);
     socket.on('player_joined', onPlayerJoined);
@@ -170,11 +182,14 @@ export default function App() {
     if (socket.connected) {
       setIsConnected(true);
       setMyId(socket.id);
+    } else {
+      socket.connect();
     }
 
     return () => {
       socket.off('connect', onConnect);
       socket.off('disconnect', onDisconnect);
+      socket.off('connect_error', onConnectError);
       socket.off('room_created', onRoomCreated);
       socket.off('room_joined', onRoomJoined);
       socket.off('player_joined', onPlayerJoined);

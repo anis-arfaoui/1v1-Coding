@@ -33,12 +33,19 @@ npm run build
 ```
 
 ### 4. Start the Application
+
+#### Option A: Development Mode (Recommended for Development)
 ```bash
+npm run dev
+```
+Starts both the **Express/Socket.IO backend server (port 3000)** and the **Vite hot-reloading frontend (port 5173)** concurrently in a single terminal. Open **[http://localhost:5173](http://localhost:5173)** in your browser!
+
+#### Option B: Production Server
+```bash
+npm run build
 npm start
 ```
-Open **[http://localhost:3000](http://localhost:3000)** in two browser tabs (or on two separate devices on the same local network) to test the real-time coding duel!
-
-> **Vite Development Mode:** Run `npm run dev` for hot module replacement with proxying to the backend on port 3000.
+Runs the hardened production HTTP & WebSocket server on **[http://localhost:3000](http://localhost:3000)** (serving pre-built static assets from `dist/`). Open it on two browser tabs or two devices on the same local network!
 
 ---
 
