@@ -51,7 +51,7 @@ complete-1v1coding/
   - Pure Web Audio API retro 8-bit sound effects.
   - Automated integration test suite (`node test/duel.test.js`).
 
-### 4. `report` (Academic Documentation)
+### 5. `report` (Academic Documentation)
 - Contains the comprehensive Agile Scrum specification report detailing user stories, use case diagrams, sequence diagrams, architecture, and sprint retrospectives for all 5 sprints.
 
 ---
