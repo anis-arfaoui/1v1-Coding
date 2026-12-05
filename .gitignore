@@ -8,10 +8,14 @@ dist/
 
 # Logs and environment
 *.log
+*.local
 .env
 .env.*
 
-# OS files
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
 .DS_Store
 Thumbs.db
 
