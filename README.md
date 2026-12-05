@@ -10,14 +10,16 @@ Submitted as part of the **Master's in Software Engineering and Smart Systems (I
 
 ```
 complete-1v1coding/
-├── 1v1-Coding-Sprint1/        # Sprint 1 Deliverable: Foundation and Multiplayer Rooms
-├── 1v1-Coding-Sprint2/        # Sprint 2 Deliverable: Coding Challenge & Match Logic
-├── 1v1-Coding-Sprint3/        # Sprint 3 Deliverable: Hardening, Deployment and Final Demo
-├── 1v1-Coding/                # Complete 5-Sprint Implementation (Full Application)
-└── report/                    # Academic Specifications & Agile Project Reports
-    ├── 1v1_Coding_Duel_Project_Report.pdf   # Full Academic Report (PDF)
-    ├── 1v1_Coding_Duel_Project_Report.html  # Standalone Printable Report (HTML)
-    └── 1v1_Coding_Duel_Project_Report.md    # Markdown Specifications
+├── 1v1-Coding-Sprint1/                    # Sprint 1 Deliverable: Foundation and Multiplayer Rooms
+├── 1v1-Coding-Sprint2/                    # Sprint 2 Deliverable: Coding Challenge & Match Logic
+├── 1v1-Coding-Sprint3/                    # Sprint 3 Deliverable: Hardening, Deployment and Final Demo
+├── 1v1-Coding/                            # Complete 5-Sprint Implementation (Full Application)
+├── report/                                # Academic Specifications & Agile Project Reports
+│   ├── 1v1_Coding_Duel_Project_Report.pdf   # Full Academic Report (PDF)
+│   ├── 1v1_Coding_Duel_Project_Report.html  # Standalone Printable Report (HTML)
+│   └── 1v1_Coding_Duel_Project_Report.md    # Markdown Specifications
+├── 1v1_Coding_Duel_Scrum_Sprint_Plan.pdf  # Agile Scrum Sprint Plan
+└── PROJECT_STATUS.md                      # Project Status, Architecture & Defense Guide
 ```
 
 ---
@@ -66,7 +68,7 @@ npm install
 npm run build
 npm start
 ```
-Open **`http://localhost:3000`** in two browser tabs to start a duel!
+Open **`http://localhost:3000`** in two browser tabs to start a duel! You can also run `npm run dev` for hot-reloading development or `npm test` to execute the regression suite.
 
 To run Sprint 2:
 
@@ -78,6 +80,16 @@ npm start
 ```
 Open **`http://localhost:3000`** in two browser tabs to start a duel!
 
+To run Sprint 1:
+
+```bash
+cd 1v1-Coding-Sprint1
+npm install
+npm run build
+npm start
+```
+Open **`http://localhost:3000`** in two browser tabs to test the lobby.
+
 To run the complete application:
 
 ```bash
@@ -86,3 +98,4 @@ npm install
 npm run build
 npm start
 ```
+Open **`http://localhost:3000`** in two browser tabs to start a duel!
